@@ -1,0 +1,14 @@
+#Expressions
+name: expression1
+on: push
+jobs:
+  runs on: ubuntu-slim 
+  steps:
+    - name: Event and branch
+      run: |
+        echo "Event: ${{ github.event_name }} "
+        echo "Branch: ${{ github.ref_name}} "
+        echo "Actor: ${{ github.actor}} "          
+  
+
+
